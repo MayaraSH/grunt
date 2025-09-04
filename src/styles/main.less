@@ -1,0 +1,48 @@
+@cor-background: #21364a;
+@cor-texto: aliceblue;
+@cor-mensagem: rgb(225, 212, 32);
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    color: @light-bg;
+    background-color: @cor-background
+}
+
+table {
+    margin: 16px auto;
+    border-collapse: collapse;
+    background: @light-bg;
+    border-radius: 10px;
+    box-shadow: 0 0 10px @cor-background;
+    padding: 10px 25px;
+
+    th, td {
+        text-align: center;
+        vertical-align: middle;
+        padding-top: 15px;
+        color: @cor-texto;
+    }
+
+    td {
+        padding: 15px 20px 20px 30px;
+    }
+}
+
+input {
+    width: 70px;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+    margin: 0 2px;
+    background-color: @cor-texto;
+    border: 1px solid @cor-background;
+    border-radius: 5px;
+}
+
+#mensagem {
+    margin-top: 15px;
+    color: @cor-mensagem;
+    font-weight: bold;
+    height: 20px;
+}
